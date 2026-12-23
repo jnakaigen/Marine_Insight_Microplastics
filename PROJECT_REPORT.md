@@ -1,4 +1,4 @@
-# MarinePhase2 Project Report
+# MarineInsight Project Report
 
 ## 1. Report Scope
 
